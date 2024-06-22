@@ -1,0 +1,1 @@
+Welcome to Notepad + (the simplest & the stupidest notepad ever)
